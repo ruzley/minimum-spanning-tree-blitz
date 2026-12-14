@@ -119,8 +119,7 @@ def main():
     ans = solve(data)
     out = "/output/" + name.rsplit(".", 1)[0] + ".out"
     with open(out, "wb") as f:
-        f.write(str(ans).encode())
-        f.write(b"\n")
+        f.write(b"%d\n" % ans)
 
 
 if __name__ == "__main__":
